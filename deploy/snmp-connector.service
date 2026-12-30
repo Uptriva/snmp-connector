@@ -1,0 +1,17 @@
+[Unit]
+Description=Uptriva SNMP Connector
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=snmp-connector
+ExecStart=/opt/snmp-connector/snmp-connector -config /etc/snmp-connector/config.yaml
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+ProtectHome=true
+ReadWritePaths=/opt/snmp-connector
+
+[Install]
+WantedBy=multi-user.target

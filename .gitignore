@@ -1,0 +1,4 @@
+/snmp-connector
+/snmp-connector-bin
+/dist/
+config.yaml
